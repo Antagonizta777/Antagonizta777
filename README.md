@@ -102,16 +102,6 @@ My focus is on continuous improvement, adaptability, and becoming a well-rounded
 
 ---
 
-## 🎯 2026 Goals
-
-- Build a strong software engineering portfolio
-- Create polished projects for recruiters to explore
-- Improve programming skills across multiple languages
-- Continue learning AI technologies
-- Graduate with real-world development experience
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -144,9 +134,8 @@ My focus is on continuous improvement, adaptability, and becoming a well-rounded
 
 ---
 
-## ☕ Fun Facts
+## ☕ Fun Facts :P
 
-- 🎮 I game after coding.
 - 📚 I'm always learning something new.
 - 💻 I enjoy exploring technology and building projects.
 - 🖥️ I love PC building and hardware.

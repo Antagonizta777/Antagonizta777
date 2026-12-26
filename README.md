@@ -43,12 +43,15 @@ My immediate goal is to continue developing well-documented projects that showca
 
 ## 💻 Technical Skills
 
-| Category | Skills |
-| --- | --- |
-| **Languages & web** | Java, Python, JavaScript, C++, SQL, HTML, CSS, Ruby |
-| **Databases & persistence** | SQLite, JDBC, MongoDB, Mongoose |
-| **Frameworks & tools** | Jekyll, Maven, JUnit 5, Git, GitHub, Markdown |
-| **Software engineering** | Object-oriented design, repository pattern, algorithms and data structures, automated testing, input validation, parameterized SQL, authentication fundamentals (PBKDF2) |
+<div align="center">
+
+| Programming Languages | Web Technologies | Databases & Frameworks | Tools & Testing |
+|:---:|:---:|:---:|:---:|
+| ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)<br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)<br>![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)<br>![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)<br>![CSS3](https://img.shields.io/badge/CSS3-1572C5?style=for-the-badge&logo=css&logoColor=white)<br>![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)<br>![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)<br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)<br>![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)<br>![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)<br>![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)<br>![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)<br>![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)<br>![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) |
+
+</div>
+
+**Software engineering:** Object-oriented design · Repository pattern · Algorithms and data structures · Automated testing · Input validation · Parameterized SQL · Authentication fundamentals (PBKDF2)
 
 My portfolio demonstrates Java contact-directory and authentication work with SQLite, plus a Jekyll/Ruby website. It also documents project experience with a Python dashboard and MongoDB/Mongoose.
 

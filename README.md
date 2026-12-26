@@ -43,17 +43,14 @@ My immediate goal is to continue developing well-documented projects that showca
 
 ## 💻 Technical Skills
 
-<div align="center">
+| Category | Skills |
+| --- | --- |
+| **Languages & web** | Java, Python, JavaScript, C++, SQL, HTML, CSS, Ruby |
+| **Databases & persistence** | SQLite, JDBC, MongoDB, Mongoose |
+| **Frameworks & tools** | Jekyll, Maven, JUnit 5, Git, GitHub, Markdown |
+| **Software engineering** | Object-oriented design, repository pattern, algorithms and data structures, automated testing, input validation, parameterized SQL, authentication fundamentals (PBKDF2) |
 
-| Programming Languages | Web Technologies | Tools & Platforms |
-|:---:|:---:|:---:|
-| ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572C5?style=for-the-badge&logo=css&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) |
-| ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) | | ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) |
-| ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | | |
-
-</div>
+My portfolio demonstrates Java contact-directory and authentication work with SQLite, plus a Jekyll/Ruby website. It also documents project experience with a Python dashboard and MongoDB/Mongoose.
 
 ---
 

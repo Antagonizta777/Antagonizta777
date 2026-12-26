@@ -1,12 +1,14 @@
 <div align="center">
 
-# 👋 Hi, I'm Cristina!
+# Hi, I'm Cristina 👋🏾
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Computer+Science+%40+SNHU;AI+Enthusiast;Web+Development+Learner;Always+Learning+Something+New;Gamer;Project+Management+for+STEM" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Computer+Science+%40+SNHU;AI+Enthusiast;Web+Development+Learner;Always+Learning+Something+New;Gamer;Project+Management+for+STEM" alt="Typing introduction" />
 
-### 👩🏾‍💻 💻 🤖 🎮 ⚙️ 🖥️ 🚀 💙
+**Computer Science Student · Software Engineering · Artificial Intelligence · Web Development**
 
-**Software Engineering Student | Computer Science @ Southern New Hampshire University**
+<a href="https://github.com/Antagonizta777">
+  <img src="https://img.shields.io/badge/GitHub-Antagonizta777-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
 
 </div>
 
@@ -14,89 +16,42 @@
 
 ## 👩🏾‍💻 About Me
 
-🎓 I am a senior Computer Science student at **Southern New Hampshire University** with a concentration in **Project Management for STEM**.
+I am a senior Computer Science student at **Southern New Hampshire University**, pursuing a concentration in **Project Management for STEM**. I am developing a strong foundation in software engineering while exploring artificial intelligence, web development, game development, and practical problem-solving.
 
-I am passionate about building software applications, exploring artificial intelligence, developing web solutions, and creating interactive experiences.
+My approach to technology is grounded in curiosity, consistency, and hands-on learning. I enjoy turning ideas into applications, improving through iterative development, and documenting my progress as I grow professionally.
 
-Many of my academic and personal projects are currently private while I continue refining them, documenting my work, and preparing selected projects for public showcase.
-
-I enjoy solving problems, learning new technologies, and improving my skills through hands-on development.
+Many academic and personal projects are currently private while I continue refining them, writing documentation, and preparing selected work for public presentation.
 
 > 💙 Programming to me means continuous learning and adaptability.
 
 ---
 
-## 🚀 Career Goals & Portfolio Growth
+## 🎯 Career Focus
 
-My goal is to grow as a developer and create meaningful technology solutions through software engineering, web development, and artificial intelligence.
+I am focused on building a professional portfolio that demonstrates both technical depth and thoughtful execution across:
 
-I am currently building my portfolio through academic projects, personal projects, and hands-on learning experiences. My GitHub will continue to grow as I refine my skills, document my work, and showcase projects that demonstrate my abilities.
+- Software engineering and application development
+- Web development and modern digital experiences
+- Artificial intelligence and emerging technology
+- Technical project planning and STEM project management
+- Indie game development
+- Practical tools and solutions for real-world problems
 
-Many of my academic projects are currently private while I continue to improve, test, and prepare those selected projects for public showcase.
-
-Areas I am interested in:
-
-- 💻 Software Engineering
-- 🌐 Web Development
-- 🤖 Artificial Intelligence
-- 🎮 Indie Game Development
-- 🏗️ Building practical & useful software solutions
-- 💻 PC Building
-
-My focus is on continuous improvement, adaptability, and becoming a well-rounded developer.
-
-> 💙 Programming to me means continuous learning and adaptability.
+My immediate goal is to continue developing well-documented projects that showcase clean implementation, reliable design decisions, and steady professional growth.
 
 ---
-## 💻 Tech Stack
+
+## 💻 Technical Skills
 
 <div align="center">
 
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 💻 Programming Languages
-
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
-
-</td>
-
-<td width="33%" align="center">
-
-### 🌐 Web Development
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-</td>
-
-<td width="33%" align="center">
-
-### 🛠️ Tools & Platforms
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown" />
-
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-
-</td>
-</tr>
-</table>
+| Programming Languages | Web Technologies | Tools & Platforms |
+|:---:|:---:|:---:|
+| ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572C5?style=for-the-badge&logo=css&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) |
+| ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) | | ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) |
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | | |
 
 </div>
 
@@ -106,13 +61,13 @@ My focus is on continuous improvement, adaptability, and becoming a well-rounded
 
 <div align="center">
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Antagonizta777&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Antagonizta777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub stats" />
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Antagonizta777&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Antagonizta777&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages" />
 
-<br/>
+<br />
 
-<img src="https://streak-stats.demolab.com?user=Antagonizta777&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://streak-stats.demolab.com?user=Antagonizta777&theme=tokyonight&hide_border=true" height="180" alt="GitHub contribution streak" />
 
 </div>
 
@@ -120,7 +75,11 @@ My focus is on continuous improvement, adaptability, and becoming a well-rounded
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Antagonizta777&theme=tokyo-night&v=2" />
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Antagonizta777&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+
+</div>
 
 ---
 
@@ -128,27 +87,25 @@ My focus is on continuous improvement, adaptability, and becoming a well-rounded
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Antagonizta777/Antagonizta777/gh-pages/github-contribution-grid-snake.svg" />
+<img src="https://raw.githubusercontent.com/Antagonizta777/Antagonizta777/gh-pages/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
 
 </div>
 
 ---
 
-## ☕ Fun Facts :P
+## Beyond the Keyboard
 
-- 📚 I'm always learning something new.
-- 💻 I enjoy exploring technology and building projects.
-- 🖥️ I love PC building and hardware.
-- 🏍️ I like working on motorcycles and cars.
+- I am continuously learning new technologies and approaches.
+- I enjoy PC building and hardware exploration.
+- I am interested in indie game development and interactive experiences.
+- I like working on motorcycles and cars.
 
 ---
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+### Thanks for visiting
 
-**Keep Learning • Keep Building • Keep Growing**
+**Keep learning · Keep building · Keep growing**
 
 </div>
-
-```
